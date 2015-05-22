@@ -31,4 +31,4 @@ We have no budget.
 ## Organizational Information
 We are a small team of eight people from XiDian University School of software 7 class.
 ## Conclusion
-So far, how to develop **Messnote** become more clear. We discussed requirement, background, feasible, project, budget and about us. After building foundation and framework, just code.
+So far, how to develop **Messnote** become more clearly. We discussed requirement, background, feasible, project, budget and about us. After building foundation and framework, just code.
