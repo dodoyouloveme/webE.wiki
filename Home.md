@@ -17,6 +17,8 @@
 ## The Statement of Need
 ## The Project Description
 ## The Budget
+We have no budget.
 ## Organizational Information
+We are a small team of eight people from XiDian University School of software 7 class.
 ## Letter Proposal
 ## Conclusion
