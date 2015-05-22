@@ -9,26 +9,26 @@
 * [Conclusion](#conclusion)
 
 ## Introduction
-**Messnote** is a website for managing your online notes.These notes maybe from a web page, your editing by self and other source.
+**Messnote** is a website for users to make online notes.These notes may be from a web page, your can edit them by yourself.
 ## Gathering Background Information
-Nowadays, almostly web pages have many redundant content, so that we are confused by them.Therefore, we want to develop an application which can filter and deduct content of the web pages. 
+Nowadays, almost every web page has many redundant content that we are angry at.Therefore, we want to develop an application which can filter the content of web pages and save information we need. 
 ## The Executive Summary
 1. requirement analysis
 2. choose a server framework and database
 3. design database and code ddl
 4. build end-point and front-point
-5. associate with front and end
+5. associate with front end and after end
 6. test
 7. release
 
 ## The Statement of Need
-Because of fragmentation of time and lots of information, we need a filter to deduct the extra content that should ignore. So that we could focus on the real and worth content.That's it.
+Because of the fragmentation of time and huge amount of information, we need a filter to delete the content that should be ignored, so we can get the useful information directly. **Messnote** is exactly the tool to help us.
 ## The Project Description
-**Messnote**'s main function is to filter the content of web pages.In addition to, it supports to manage notebooks and related notes, save your discoveries on Internet.
+**Messnote**'s main function is to filter the content of web pages.In addition, it supports to manage notes of the page and add related notes we can refer to, save the useful informationg you get from the Internet.
 The whole project is divided into the following steps, analysising, designing, coding and testing. 
 ## The Budget
-We have no budget.
+The project needs no budget.
 ## Organizational Information
-We are a small team of eight people from XiDian University School of software 7 class.
+We are a team of eight students from XiDian University, School of software, Class 131214.
 ## Conclusion
-So far, how to develop **Messnote** become more clearly. We discussed requirement, background, feasible, project, budget and about us. After building foundation and framework, just code.
+So far, how to develop **Messnote** becomes more and more clearly. We have discussed the requirement, background, feasibility, budget of the application we have to develop. After building foundation and architecture, just coding.
