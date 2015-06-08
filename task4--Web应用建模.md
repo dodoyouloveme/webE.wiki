@@ -9,6 +9,7 @@
          系统管理人:网页处理，维护系统，发布信息，更新功能。
          用例图如下：
 ![用例图](https://github.com/AllaseYo33/uml/blob/master/usecase.png)
+      
       1.2活动图（制作笔记过程）
          通过uml activity进行精化建模
          活动图如下：
@@ -18,6 +19,7 @@
          内容的结构方面：主要有以下几个类：笔记，分类，用户，评论，收藏，关注；
          类图如下：
 ![类图](https://github.com/AllaseYo33/uml/blob/master/class.png)
+
       2.2状态图
          内容的行为方面：根据Web应用的类型和复杂程度建模
          状态图如下：
