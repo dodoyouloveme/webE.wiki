@@ -25,9 +25,17 @@ note = {
 	"note_content" : 'content',
 	"notebookid" : '1',
 	"notebook_name" : 'default notebook',
-	"private" : false, 
+	"username" : 'x-web',
 	"create_date" : '2015-07-05 10:46:00',
 	"change_date" : '2015-07-05 10:46:00'
+}
+// 笔记列表
+notelist = {
+	"noteid" : '1',
+	"private" : false,
+	"change_date" : '2015-07-05 10:46:00'
+	"username" : 'x-web',
+	'visits' : 1
 }
 ```
 
