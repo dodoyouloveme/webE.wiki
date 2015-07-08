@@ -15,8 +15,8 @@ notebook = {
 	"notebookid" : '1',
 	"notebook_name" : 'default',
 	"notebook_description" : 'default notebook',
-        "userid" : '1',
-        "username" : 'x-web',
+    "userid" : '1',
+    "username" : 'x-web',
 	"create_date" : '2015-07-05 10:46:00',
 	"change_date" : '2015-07-05 10:46:00'
 }
@@ -30,7 +30,7 @@ note = {
 	"username" : 'x-web',
 	"create_date" : '2015-07-05 10:46:00',
 	"change_date" : '2015-07-05 10:46:00',
-        "visits" : '1'
+    "visits" : '1'
 }
 ```
 
