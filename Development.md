@@ -15,6 +15,8 @@ notebook = {
 	"notebookid" : '1',
 	"notebook_name" : 'default',
 	"notebook_description" : 'default notebook',
+        "userid" : '1',
+        "username" : 'x-web',
 	"create_date" : '2015-07-05 10:46:00',
 	"change_date" : '2015-07-05 10:46:00'
 }
@@ -27,15 +29,8 @@ note = {
 	"notebook_name" : 'default notebook',
 	"username" : 'x-web',
 	"create_date" : '2015-07-05 10:46:00',
-	"change_date" : '2015-07-05 10:46:00'
-}
-// 笔记列表
-notelist = {
-	"noteid" : '1',
-	"private" : false,
-	"change_date" : '2015-07-05 10:46:00'
-	"username" : 'x-web',
-	'visits' : 1
+	"change_date" : '2015-07-05 10:46:00',
+        "visits" : '1'
 }
 ```
 
